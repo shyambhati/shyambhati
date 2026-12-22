@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="Shyam Kumar, Senior Full Stack Java Developer">
+<rect width="1000" height="300" rx="14" fill="#10231c"/>
+<g font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+<text x="48" y="122" font-size="62" font-weight="700" fill="#f3f7f4">Shyam Kumar</text>
+<text x="50" y="168" font-size="25" fill="#8fd16a">Senior Full Stack Java Developer</text>
+<text x="50" y="218" font-size="19" fill="#b9c9c0">Java, Spring Boot, Microservices, React.js</text>
+<text x="50" y="246" font-size="19" fill="#b9c9c0">Greater Noida, India</text>
+</g>
+<rect x="560" y="34" width="406" height="232" rx="10" fill="#0a1713" stroke="#28483b"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="16" fill="#dfe9e3">
+<text x="582" y="72">{</text>
+<text x="602" y="100"><tspan fill="#8fd16a">"experience"</tspan>: <tspan fill="#f2c572">"9+ years"</tspan>,</text>
+<text x="602" y="128"><tspan fill="#8fd16a">"focus"</tspan>: <tspan fill="#f2c572">"backend"</tspan>,</text>
+<text x="602" y="156"><tspan fill="#8fd16a">"domains"</tspan>: [<tspan fill="#f2c572">"banking"</tspan>,</text>
+<text x="622" y="184"><tspan fill="#f2c572">"travel"</tspan>, <tspan fill="#f2c572">"insurance"</tspan>],</text>
+<text x="602" y="212"><tspan fill="#8fd16a">"learning"</tspan>: <tspan fill="#f2c572">"Agentic AI"</tspan></text>
+<text x="582" y="240">}</text>
+</g>
+</svg>
